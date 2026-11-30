@@ -18,18 +18,18 @@ PathoROB contains **four datasets** covering 28 biological classes from 34 medic
 
 | Rank | Foundation Model                                                                                      |      TCGA 2x2 |  Camelyon |  Tolkach ESCA |      Average (↓) |
 |------|:------------------------------------------------------------------------------------------------------|--------------:|----------:|--------------:|-----------------:|
-| 1    | METTLE 1.5                                                                                            |         0.878 |     0.946 |         0.968 |            0.931 |
-| 2    | Atlas 2 <sup>[[1]](https://arxiv.org/pdf/2601.05148)</sup>                                            |         0.879 |     0.940 |         0.964 |            0.928 |
-| 3    | RudolfV 2-S <sup>[[2]](https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf)</sup> |         0.857 |     0.930 |         0.965 |            0.917 |
-| 4    | RudolfV 2 <sup>[[2]](https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf)</sup> |         0.861 |     0.897 |         0.964 |            0.907 |
-| 5    | RudolfV 2-B <sup>[[2]](https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf)</sup> |         0.853 |     0.877 |         0.959 |            0.896 |
-| 6    | GenBio-PathFM <sup>[[3]](https://www.biorxiv.org/content/10.64898/2026.03.17.712534v1.full.pdf)</sup> |         0.838 |     0.865 |         0.960 |            0.888 |
+| 1    | METTLE 1.5 <sup>[[1]](https://huggingface.co/slideflow-labs/mettle-1.5)</sup>                         |         0.878 |     0.946 |         0.968 |            0.931 |
+| 2    | Atlas 2 <sup>[[2]](https://arxiv.org/pdf/2601.05148)</sup>                                            |         0.879 |     0.940 |         0.964 |            0.928 |
+| 3    | RudolfV 2-S <sup>[[3]](https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf)</sup> |         0.857 |     0.930 |         0.965 |            0.917 |
+| 4    | RudolfV 2 <sup>[[3]](https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf)</sup> |         0.861 |     0.897 |         0.964 |            0.907 |
+| 5    | RudolfV 2-B <sup>[[3]](https://cdn.prod.website-files.com/67adb01f31489469b513304a/6a74e2f9f1d4aef06489a3f1_RudolfV_2_260806.pdf)</sup> |         0.853 |     0.877 |         0.959 |            0.896 |
+| 6    | GenBio-PathFM <sup>[[4]](https://www.biorxiv.org/content/10.64898/2026.03.17.712534v1.full.pdf)</sup> |         0.838 |     0.865 |         0.960 |            0.888 |
 | 7    | Virchow2                                                                                              |         0.822 |     0.806 |         0.955 |            0.861 |
 | 8    | CONCHv1.5                                                                                             |         0.832 |     0.774 |         0.951 |            0.852 |
 | 9    | Atlas                                                                                                 |         0.826 |     0.785 |         0.938 |            0.850 |
 | 10   | Virchow                                                                                               |         0.761 |     0.751 |         0.932 |            0.815 |
 | 11   | H0-mini                                                                                               |         0.794 |     0.718 |         0.932 |            0.815 |
-| 12   | H-optimus-1 <sup>[[3]](https://www.biorxiv.org/content/10.64898/2026.03.17.712534v1.full.pdf)</sup> |         0.853 |     0.645 |         0.944 |            0.814 |
+| 12   | H-optimus-1 <sup>[[4]](https://www.biorxiv.org/content/10.64898/2026.03.17.712534v1.full.pdf)</sup> |         0.853 |     0.645 |         0.944 |            0.814 |
 | 13   | Conch                                                                                                 |         0.824 |     0.662 |         0.951 |            0.812 |
 | 14   | H-optimus-0                                                                                           |         0.812 |     0.705 |         0.918 |            0.812 |
 | 15   | UNI2-h                                                                                                |         0.803 |     0.544 |         0.923 |            0.757 |
@@ -46,7 +46,7 @@ PathoROB contains **four datasets** covering 28 biological classes from 34 medic
 | 26   | Phikon-v2                                                                                             |         0.619 |     0.019 |         0.768 |            0.469 |
 | 27   | Ciga                                                                                                  |         0.511 |     0.135 |         0.693 |            0.446 |
 
-Results for models with superscripts <sup>[N]</sup> were taken from the linked external publications. Note that they were not validated by the authors of this repository. All other results were computed as part of our benchmarking study. For details as well as for the APD and clustering score results, please check our [full paper](https://www.nature.com/articles/s41467-026-73923-2).
+Results for models with superscripts <sup>[N]</sup> were either obtained from external publications or computed separately from the original benchmarking study. Note that results from external publications were not validated by the authors of this repository. All other results were computed as part of the study. For details as well as for the APD and clustering score results, please check our [full paper](https://www.nature.com/articles/s41467-026-73923-2).
 
 > [!Note]
 > If you want your model to be added, please [contact](#contact) us.
